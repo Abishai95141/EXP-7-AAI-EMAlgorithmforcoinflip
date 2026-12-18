@@ -146,7 +146,7 @@ Running the program prints:
 4. The final `theta_A` and `theta_B` values after convergence.
 5. The log-likelihood history, used to monitor training progress.
 
-With the data and starting values from the video, the program converges in 13 iterations to approximately:
+With the data and starting values from the video, the program converges in 21 iterations to approximately:
 
 ```text
 Final theta_A (P(heads | Coin A)): 0.7968
@@ -167,8 +167,8 @@ The log-likelihood increases from one EM iteration to the next, which indicates 
 ### Requirements
 
 To run this script, kindly ensure you have the following Python libraries installed:
-* `numpy`[cite: 1]
-* `scipy` (specifically `scipy.stats.binom`)[cite: 1]
+* `numpy`
+* `scipy` (specifically `scipy.stats.binom`)
 
 ### Command
 
