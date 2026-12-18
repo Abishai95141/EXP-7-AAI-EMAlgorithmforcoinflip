@@ -1,3 +1,5 @@
+## Name: Abishai K C
+## Register No: 212223240002
 # Exp:7 - Expectation–Maximization for the Two-Coin Flipping Experiment
 ## Date: 02/12/2026
 
